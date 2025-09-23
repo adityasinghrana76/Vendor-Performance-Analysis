@@ -1,0 +1,486 @@
+2025-09-15 12:44:08,127 - INFO - Ingesting begin_inventory.csv in db
+2025-09-15 12:44:09,630 - INFO - Ingesting end_inventory.csv in db
+2025-09-15 12:44:14,104 - INFO - Ingesting purchases.csv in db
+2025-09-15 12:44:36,888 - INFO - Ingesting purchase_prices.csv in db
+2025-09-15 12:44:48,955 - INFO - Ingesting sales.csv in db
+2025-09-15 12:48:30,954 - INFO - Ingesting vendor_invoice.csv in db
+2025-09-15 12:48:31,042 - INFO - -------------Ingestion Complete-------------
+2025-09-15 12:48:31,042 - INFO - 
+Total Time Taken: 4.38517728249232 minutes
+2025-09-15 15:22:02,281 - INFO - Creating Vendor Summary Table.....
+2025-09-15 15:38:52,092 - INFO - Creating Vendor Summary Table.....
+2025-09-15 15:54:36,001 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 15:54:36,004 - WARNING - No such comm: 964fdeeb-615a-4686-a383-f91f61adec48
+2025-09-15 15:54:36,004 - DEBUG - Current comms: []
+2025-09-15 15:57:01,121 - INFO - Creating Vendor Summary Table.....
+2025-09-15 15:59:53,561 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 15:59:53,564 - WARNING - No such comm: 43a67d66-0dc6-4cf5-93b6-6e150c16df19
+2025-09-15 15:59:53,564 - DEBUG - Current comms: []
+2025-09-15 16:17:39,815 - INFO - Creating Vendor Summary Table.....
+2025-09-15 16:19:58,226 - INFO - Creating Vendor Summary Table.....
+2025-09-15 16:20:23,126 - INFO -    VendorNumber                   VendorName  Brand              Description  \
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black   
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice Volume  TotalPurchaseQuantity  \
+0          26.27        36.99   1750                 145080   
+1          23.19        28.99   1750                 164038   
+2          18.24        24.99   1750                 187407   
+3          16.17        22.99   1750                 201682   
+4          21.89        29.99   1750                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  
+0        672819.31       260999.20     68601.68  
+1        561512.37       294438.66    144929.24  
+2        461140.15       343854.07    123780.22  
+3        420050.01       368242.80    257032.07  
+4        545778.28       249587.83    257032.07  
+2025-09-15 16:20:23,135 - INFO - Cleaning Data.....
+2025-09-15 16:21:39,884 - INFO - Creating Vendor Summary Table.....
+2025-09-15 16:22:02,883 - INFO -    VendorNumber                   VendorName  Brand              Description  \
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black   
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice Volume  TotalPurchaseQuantity  \
+0          26.27        36.99   1750                 145080   
+1          23.19        28.99   1750                 164038   
+2          18.24        24.99   1750                 187407   
+3          16.17        22.99   1750                 201682   
+4          21.89        29.99   1750                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  
+0        672819.31       260999.20     68601.68  
+1        561512.37       294438.66    144929.24  
+2        461140.15       343854.07    123780.22  
+3        420050.01       368242.80    257032.07  
+4        545778.28       249587.83    257032.07  
+2025-09-15 16:22:02,886 - INFO - Cleaning Data.....
+2025-09-15 16:23:02,945 - INFO - Creating Vendor Summary Table.....
+2025-09-15 16:23:26,783 - INFO -    VendorNumber                   VendorName  Brand              Description  \
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black   
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice Volume  TotalPurchaseQuantity  \
+0          26.27        36.99   1750                 145080   
+1          23.19        28.99   1750                 164038   
+2          18.24        24.99   1750                 187407   
+3          16.17        22.99   1750                 201682   
+4          21.89        29.99   1750                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  
+0        672819.31       260999.20     68601.68  
+1        561512.37       294438.66    144929.24  
+2        461140.15       343854.07    123780.22  
+3        420050.01       368242.80    257032.07  
+4        545778.28       249587.83    257032.07  
+2025-09-15 16:23:26,786 - INFO - Cleaning Data.....
+2025-09-15 16:28:47,520 - INFO - Creating Vendor Summary Table.....
+2025-09-15 16:29:11,154 - INFO -    VendorNumber                   VendorName  Brand              Description  \
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black   
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice Volume  TotalPurchaseQuantity  \
+0          26.27        36.99   1750                 145080   
+1          23.19        28.99   1750                 164038   
+2          18.24        24.99   1750                 187407   
+3          16.17        22.99   1750                 201682   
+4          21.89        29.99   1750                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  
+0        672819.31       260999.20     68601.68  
+1        561512.37       294438.66    144929.24  
+2        461140.15       343854.07    123780.22  
+3        420050.01       368242.80    257032.07  
+4        545778.28       249587.83    257032.07  
+2025-09-15 16:29:11,157 - INFO - Cleaning Data.....
+2025-09-15 16:29:11,167 - INFO -    VendorNumber                VendorName  Brand              Description  \
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black   
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice  Volume  TotalPurchaseQuantity  \
+0          26.27        36.99  1750.0                 145080   
+1          23.19        28.99  1750.0                 164038   
+2          18.24        24.99  1750.0                 187407   
+3          16.17        22.99  1750.0                 201682   
+4          21.89        29.99  1750.0                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  GrossProfit  ProfitMargin  \
+0        672819.31       260999.20     68601.68   1290667.91     25.297693   
+1        561512.37       294438.66    144929.24   1015032.27     21.062810   
+2        461140.15       343854.07    123780.22   1119816.92     24.675786   
+3        420050.01       368242.80    257032.07   1214774.94     27.139908   
+4        545778.28       249587.83    257032.07   1199901.61     28.412764   
+
+   StockTurnover  SalesToPurchaseRatio  
+0       0.979108              1.338647  
+1       0.976890              1.266830  
+2       0.998575              1.327594  
+3       0.993703              1.372493  
+4       0.983556              1.396897  
+2025-09-15 16:29:11,170 - INFO - Ingesting data.....
+2025-09-15 16:29:11,222 - INFO - Completed
+2025-09-15 16:44:43,762 - INFO - Creating Vendor Summary Table.....
+2025-09-15 16:45:10,713 - INFO -    VendorNumber                   VendorName  Brand              Description  \
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black   
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice Volume  TotalPurchaseQuantity  \
+0          26.27        36.99   1750                 145080   
+1          23.19        28.99   1750                 164038   
+2          18.24        24.99   1750                 187407   
+3          16.17        22.99   1750                 201682   
+4          21.89        29.99   1750                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  
+0        672819.31       260999.20     68601.68  
+1        561512.37       294438.66    144929.24  
+2        461140.15       343854.07    123780.22  
+3        420050.01       368242.80    257032.07  
+4        545778.28       249587.83    257032.07  
+2025-09-15 16:45:10,716 - INFO - Cleaning Data.....
+2025-09-15 16:45:10,722 - INFO -    VendorNumber                VendorName  Brand              Description  \
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black   
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice  Volume  TotalPurchaseQuantity  \
+0          26.27        36.99  1750.0                 145080   
+1          23.19        28.99  1750.0                 164038   
+2          18.24        24.99  1750.0                 187407   
+3          16.17        22.99  1750.0                 201682   
+4          21.89        29.99  1750.0                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  GrossProfit  ProfitMargin  \
+0        672819.31       260999.20     68601.68   1290667.91     25.297693   
+1        561512.37       294438.66    144929.24   1015032.27     21.062810   
+2        461140.15       343854.07    123780.22   1119816.92     24.675786   
+3        420050.01       368242.80    257032.07   1214774.94     27.139908   
+4        545778.28       249587.83    257032.07   1199901.61     28.412764   
+
+   StockTurnover  SalesToPurchaseRatio  
+0       0.979108              1.338647  
+1       0.976890              1.266830  
+2       0.998575              1.327594  
+3       0.993703              1.372493  
+4       0.983556              1.396897  
+2025-09-15 16:45:10,725 - INFO - Ingesting data.....
+2025-09-15 16:45:10,808 - INFO - Completed
+2025-09-15 16:47:09,342 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 16:47:09,345 - WARNING - No such comm: 2be1a14e-af40-46c6-85a3-dd49c40e3cfb
+2025-09-15 16:47:09,345 - DEBUG - Current comms: []
+2025-09-15 16:51:24,081 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 16:51:24,085 - WARNING - No such comm: 11102c85-dd96-493f-94ca-77de55800c65
+2025-09-15 16:51:24,085 - DEBUG - Current comms: []
+2025-09-15 16:52:15,862 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 16:52:15,865 - WARNING - No such comm: b233975a-323e-4b77-ae7c-8b4b0d62a47e
+2025-09-15 16:52:15,865 - DEBUG - Current comms: []
+2025-09-15 16:52:34,190 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 16:52:34,194 - WARNING - No such comm: 6e797018-df64-4e57-b2cd-17233e72b35d
+2025-09-15 16:52:34,194 - DEBUG - Current comms: []
+2025-09-15 17:23:18,297 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 17:23:18,300 - WARNING - No such comm: 0ce21dfb-a67b-4694-99b2-2915ce75ce8f
+2025-09-15 17:23:18,301 - DEBUG - Current comms: []
+2025-09-15 18:01:25,498 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 18:01:25,502 - WARNING - No such comm: 125f53c1-e1d0-4bd3-b057-b1d2c42d5319
+2025-09-15 18:01:25,502 - DEBUG - Current comms: []
+2025-09-15 20:27:14,023 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 20:27:14,025 - WARNING - No such comm: 39647261-7918-46c3-81de-75c07149c55e
+2025-09-15 20:27:14,026 - DEBUG - Current comms: []
+2025-09-15 20:37:43,264 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 20:37:43,276 - WARNING - No such comm: dfb2f483-5a78-4653-8c59-5a8a132379a5
+2025-09-15 20:37:43,276 - DEBUG - Current comms: []
+2025-09-15 21:00:58,170 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-15 21:00:58,172 - WARNING - No such comm: 6836df2a-af64-4c9f-a6fb-bbf957b43f5d
+2025-09-15 21:00:58,172 - DEBUG - Current comms: []
+2025-09-17 12:43:55,934 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-17 12:43:55,937 - WARNING - No such comm: e03d6e89-986c-4128-952e-4ce6ccd3a89a
+2025-09-17 12:43:55,937 - DEBUG - Current comms: []
+2025-09-17 13:19:29,146 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-17 13:19:29,149 - WARNING - No such comm: 0e821d02-4765-4032-bf1c-3bb4941fb1ec
+2025-09-17 13:19:29,149 - DEBUG - Current comms: []
+2025-09-17 13:57:26,761 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-17 13:57:26,793 - WARNING - No such comm: cea0f106-169a-44c1-8b5c-24e2138d6f6c
+2025-09-17 13:57:26,793 - DEBUG - Current comms: []
+2025-09-17 15:14:04,124 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-17 15:14:04,127 - WARNING - No such comm: 8a0930a9-32da-468b-bd84-2c49870fdad2
+2025-09-17 15:14:04,127 - DEBUG - Current comms: []
+2025-09-17 16:14:32,167 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-17 16:14:32,168 - WARNING - No such comm: d934663c-2704-4fc0-95dd-142f87e18eab
+2025-09-17 16:14:32,169 - DEBUG - Current comms: []
+2025-09-18 11:39:03,492 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-18 11:39:03,494 - WARNING - No such comm: 8ff072b5-25fc-49e8-825b-226cd106099e
+2025-09-18 11:39:03,494 - DEBUG - Current comms: []
+2025-09-18 11:48:37,184 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-18 11:48:37,187 - WARNING - No such comm: e9e2763d-eab0-4226-8bcf-2df11c2a177f
+2025-09-18 11:48:37,187 - DEBUG - Current comms: []
+2025-09-18 12:22:18,643 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-18 12:22:18,646 - WARNING - No such comm: 7e9080b0-fbf9-4453-86f3-15ae1e299d99
+2025-09-18 12:22:18,646 - DEBUG - Current comms: []
+2025-09-18 12:37:02,012 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-18 12:37:02,014 - WARNING - No such comm: 9cb0d38b-31e1-4733-b7f9-46a2aac2b215
+2025-09-18 12:37:02,014 - DEBUG - Current comms: []
+2025-09-18 13:16:37,478 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-18 13:16:37,481 - WARNING - No such comm: 1bca0574-3061-44eb-b646-aaf2d5ed86b0
+2025-09-18 13:16:37,481 - DEBUG - Current comms: []
+2025-09-18 15:51:39,579 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-18 15:51:39,581 - WARNING - No such comm: 57a730b9-91ca-4cbc-8e9e-67402821a596
+2025-09-18 15:51:39,582 - DEBUG - Current comms: []
+2025-09-18 16:58:19,980 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-18 16:58:19,987 - WARNING - No such comm: f95a2562-c3a8-4fa8-81db-0135e716c9cd
+2025-09-18 16:58:19,987 - DEBUG - Current comms: []
+2025-09-18 19:26:56,959 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-18 19:26:56,964 - WARNING - No such comm: b982f2f3-1740-4c3c-aa05-4a7b6853ad53
+2025-09-18 19:26:56,964 - DEBUG - Current comms: []
+2025-09-19 13:45:54,668 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-19 13:45:54,670 - WARNING - No such comm: 2da272c4-a17a-4b7c-bcd5-7edaf68eddd1
+2025-09-19 13:45:54,670 - DEBUG - Current comms: []
+2025-09-19 15:14:45,944 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-19 15:14:45,950 - WARNING - No such comm: d4b29db2-ecb1-4ad1-81bc-efe34bc37c97
+2025-09-19 15:14:45,950 - DEBUG - Current comms: []
+2025-09-19 17:04:49,663 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-19 17:04:49,669 - WARNING - No such comm: 004c8abb-1305-4369-9d21-24337ca52280
+2025-09-19 17:04:49,670 - DEBUG - Current comms: []
+2025-09-19 17:40:53,732 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-19 17:40:53,739 - WARNING - No such comm: b39ba8a2-37df-4545-8599-6aedb8713804
+2025-09-19 17:40:53,740 - DEBUG - Current comms: []
+2025-09-19 21:13:05,645 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-19 21:13:05,649 - WARNING - No such comm: 36085a4b-dc35-4135-a736-dcfb8635881b
+2025-09-19 21:13:05,650 - DEBUG - Current comms: []
+2025-09-19 22:11:17,649 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-19 22:11:17,652 - WARNING - No such comm: 432be6fc-f782-411a-b634-8ac39d9405f8
+2025-09-19 22:11:17,652 - DEBUG - Current comms: []
+2025-09-19 23:17:51,729 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-19 23:17:51,735 - WARNING - No such comm: d10eb883-09fd-464e-937d-a75a127a7ddf
+2025-09-19 23:17:51,735 - DEBUG - Current comms: []
+2025-09-20 00:14:46,569 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 00:14:46,573 - WARNING - No such comm: 30023902-8562-4817-85bb-65734c609b0c
+2025-09-20 00:14:46,573 - DEBUG - Current comms: []
+2025-09-20 00:32:36,450 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 00:32:36,453 - WARNING - No such comm: 2920a9de-3bff-4937-a469-244ad381ca9f
+2025-09-20 00:32:36,453 - DEBUG - Current comms: []
+2025-09-20 12:44:10,594 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 12:44:10,596 - WARNING - No such comm: 972142e1-2072-477d-9888-54fb4533a801
+2025-09-20 12:44:10,596 - DEBUG - Current comms: []
+2025-09-20 12:58:03,935 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 12:58:03,939 - WARNING - No such comm: 2ced7757-35a9-40f2-914a-b57289a2ddaf
+2025-09-20 12:58:03,940 - DEBUG - Current comms: []
+2025-09-20 14:28:59,911 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 14:28:59,913 - WARNING - No such comm: 648e57b4-d6b3-464d-a705-24a8d6188a52
+2025-09-20 14:28:59,913 - DEBUG - Current comms: []
+2025-09-20 14:30:25,540 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 14:30:25,545 - WARNING - No such comm: ca204664-5b46-4350-b9eb-4f74a77f5c48
+2025-09-20 14:30:25,545 - DEBUG - Current comms: []
+2025-09-20 14:31:29,912 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 14:31:29,915 - WARNING - No such comm: df8c2a6d-ae43-4d1b-979e-0bfa281a5872
+2025-09-20 14:31:29,915 - DEBUG - Current comms: []
+2025-09-20 14:32:35,584 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 14:32:35,586 - WARNING - No such comm: 9d388c83-7ce7-4ca9-9115-5aa978c662e1
+2025-09-20 14:32:35,587 - DEBUG - Current comms: []
+2025-09-20 14:40:21,688 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 14:40:21,692 - WARNING - No such comm: ba040a19-7437-4dd7-beac-95a1173e0dc9
+2025-09-20 14:40:21,692 - DEBUG - Current comms: []
+2025-09-20 19:00:48,646 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 19:00:48,651 - WARNING - No such comm: 595cc39f-7ed0-4c55-a919-e4ada3fd4bce
+2025-09-20 19:00:48,651 - DEBUG - Current comms: []
+2025-09-20 21:33:11,378 - ERROR - No such comm target registered: jupyter.widget.control
+2025-09-20 21:33:11,382 - WARNING - No such comm: 1f366c8f-34a1-4ca6-b0fc-fe2b4d02b2dc
+2025-09-20 21:33:11,382 - DEBUG - Current comms: []
+2025-09-21 13:04:41,488 - INFO - Creating Vendor Summary Table.....
+2025-09-21 13:05:51,846 - INFO -    VendorNumber                   VendorName  Brand              Description  \
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black   
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice Volume  TotalPurchaseQuantity  \
+0          26.27        36.99   1750                 145080   
+1          23.19        28.99   1750                 164038   
+2          18.24        24.99   1750                 187407   
+3          16.17        22.99   1750                 201682   
+4          21.89        29.99   1750                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  
+0        672819.31       260999.20     68601.68  
+1        561512.37       294438.66    144929.24  
+2        461140.15       343854.07    123780.22  
+3        420050.01       368242.80    257032.07  
+4        545778.28       249587.83    257032.07  
+2025-09-21 13:05:51,870 - INFO - Cleaning Data.....
+2025-09-21 13:05:51,899 - INFO -    VendorNumber                VendorName  Brand              Description  \
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black   
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice  Volume  TotalPurchaseQuantity  \
+0          26.27        36.99  1750.0                 145080   
+1          23.19        28.99  1750.0                 164038   
+2          18.24        24.99  1750.0                 187407   
+3          16.17        22.99  1750.0                 201682   
+4          21.89        29.99  1750.0                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  GrossProfit  ProfitMargin  \
+0        672819.31       260999.20     68601.68   1290667.91     25.297693   
+1        561512.37       294438.66    144929.24   1015032.27     21.062810   
+2        461140.15       343854.07    123780.22   1119816.92     24.675786   
+3        420050.01       368242.80    257032.07   1214774.94     27.139908   
+4        545778.28       249587.83    257032.07   1199901.61     28.412764   
+
+   StockTurnover  SalesToPurchaseRatio  
+0       0.979108              1.338647  
+1       0.976890              1.266830  
+2       0.998575              1.327594  
+3       0.993703              1.372493  
+4       0.983556              1.396897  
+2025-09-21 13:05:51,914 - INFO - Ingesting data.....
+2025-09-21 13:05:52,094 - INFO - Completed
+2025-09-21 13:05:52,131 - INFO - Creating Vendor Summary Table.....
+2025-09-21 13:07:14,148 - INFO -    VendorNumber                   VendorName  Brand              Description  \
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black   
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice Volume  TotalPurchaseQuantity  \
+0          26.27        36.99   1750                 145080   
+1          23.19        28.99   1750                 164038   
+2          18.24        24.99   1750                 187407   
+3          16.17        22.99   1750                 201682   
+4          21.89        29.99   1750                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  
+0        672819.31       260999.20     68601.68  
+1        561512.37       294438.66    144929.24  
+2        461140.15       343854.07    123780.22  
+3        420050.01       368242.80    257032.07  
+4        545778.28       249587.83    257032.07  
+2025-09-21 13:07:14,158 - INFO - Cleaning Data.....
+2025-09-21 13:07:14,178 - INFO -    VendorNumber                VendorName  Brand              Description  \
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black   
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka   
+
+   PurchasePrice  ActualPrice  Volume  TotalPurchaseQuantity  \
+0          26.27        36.99  1750.0                 145080   
+1          23.19        28.99  1750.0                 164038   
+2          18.24        24.99  1750.0                 187407   
+3          16.17        22.99  1750.0                 201682   
+4          21.89        29.99  1750.0                 138109   
+
+   TotalPurchaseDollars  TotalSalesQuantity  TotalSalesDollars  \
+0            3811251.60            142049.0         5101919.51   
+1            3804041.22            160247.0         4819073.49   
+2            3418303.68            187140.0         4538120.60   
+3            3261197.94            200412.0         4475972.88   
+4            3023206.01            135838.0         4223107.62   
+
+   TotalSalesPrice  TotalExciseTax  FreightCost  GrossProfit  ProfitMargin  \
+0        672819.31       260999.20     68601.68   1290667.91     25.297693   
+1        561512.37       294438.66    144929.24   1015032.27     21.062810   
+2        461140.15       343854.07    123780.22   1119816.92     24.675786   
+3        420050.01       368242.80    257032.07   1214774.94     27.139908   
+4        545778.28       249587.83    257032.07   1199901.61     28.412764   
+
+   StockTurnover  SalesToPurchaseRatio  
+0       0.979108              1.338647  
+1       0.976890              1.266830  
+2       0.998575              1.327594  
+3       0.993703              1.372493  
+4       0.983556              1.396897  
+2025-09-21 13:07:14,190 - INFO - Ingesting data.....
+2025-09-21 13:07:14,332 - INFO - Completed
